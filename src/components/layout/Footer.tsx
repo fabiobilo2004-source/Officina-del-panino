@@ -161,18 +161,8 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-border text-center text-xs text-muted-foreground flex flex-col md:flex-row justify-between items-center gap-4">
+      <div className="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-border text-center text-xs text-muted-foreground">
         <p>&copy; {new Date().getFullYear()} Officina del Panino. {t.rights[lang]}</p>
-        <a
-          href="https://www.instagram.com/fabioshkurta7/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="group flex items-center gap-2 text-muted-foreground/60 hover:text-primary transition-colors duration-300"
-        >
-          <span className="w-4 h-px bg-current transition-all duration-300 group-hover:w-6" />
-          <span className="font-display text-[10px] tracking-[0.25em] uppercase">Powered by Fabio Shkurta</span>
-          <span className="w-4 h-px bg-current transition-all duration-300 group-hover:w-6" />
-        </a>
       </div>
     </footer>
   );
