@@ -653,7 +653,12 @@
           "close": "02:30"
         }
       ],
-      "closures": [],
+      "closures": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-26"
+        }
+      ],
       "specials": []
     },
     "santarcangelo": {
