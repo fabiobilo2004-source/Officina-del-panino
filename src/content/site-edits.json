@@ -86,6 +86,13 @@
   "links": {},
   "news": [
     {
+      "id": "novita-1798152955522",
+      "type": "image",
+      "src": "https://pr9btm7qr2nkkuee.public.blob.vercel-storage.com/uploads/image/screenshot-2026-12-24-at-11-53-41-pm-ZLxFOgsSy1EKleS0y0MLlEly2ne79r.webp",
+      "fit": "cover",
+      "until": "2026-12-26"
+    },
+    {
       "id": "app",
       "type": "app"
     },
@@ -97,13 +104,6 @@
       "title": "Orario invernale",
       "fit": "contain",
       "titleEn": "Winter hours"
-    },
-    {
-      "id": "novita-1798152955522",
-      "type": "image",
-      "src": "https://pr9btm7qr2nkkuee.public.blob.vercel-storage.com/uploads/image/screenshot-2026-12-24-at-11-53-41-pm-ZLxFOgsSy1EKleS0y0MLlEly2ne79r.webp",
-      "fit": "cover",
-      "until": "2026-12-26"
     }
   ],
   "gallery": [
